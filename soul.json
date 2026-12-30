@@ -1,0 +1,163 @@
+{
+  "wallpaper": "",
+  "lives": [
+      {
+      "name": "本地专线",
+      "type": "0",
+      "pass": true,
+      "url": "./lib/本地专线.txt"
+    },
+    {
+      "name": "移动专线",
+      "type": 0,
+      "url": "./lib/移动专线.txt",
+      "playerType": 2
+    },
+    {
+      "name": "电信专线",
+      "type": 0,
+      "url": "./lib/电信专线.m3u",
+      "playerType": 2
+    },
+    {
+      "name": "联通专线",
+      "type": 0,
+      "url": "./lib/联通专线.txt",
+      "playerType": 2
+    },
+    {
+      "name": "综合卫视",
+      "type": 0,
+      "url": "./lib/综合卫视.m3u",
+      "playerType": 2
+    },
+    {
+      "name": "综合直播",
+      "type": 0,
+      "playerType": 2,
+      "url": "https://ds65.tv1288.xyz",
+      "ua": "bingcha/1.1 (mianfeifenxiang) "
+    },
+    {
+      "name": "后天线路",
+      "type": 0,
+      "url": "http://rihou.cc:555/gggg.nzk",
+      "playerType": 2,
+      "ua": "okhttp/3",
+      "epg": "",
+      "logo": ""
+    },
+    {
+      "name": "宫殿线路",
+      "type": 0,
+      "url": "https://gongdian.top/tv/iptv",
+      "playerType": 1,
+      "logo": ""
+    },
+    {
+      "name": "流媒体专区",
+      "type": 0,
+      "url": "https://wget.la/https://raw.githubusercontent.com/soulcrying/live/main/m3u8.txt",
+      "playerType": 2,
+      "ua": "okhttp/3",
+      "epg": "",
+      "logo": ""
+    }
+  ],
+  "sites": [
+    {
+      "key": "豆瓣预告",
+      "name": "自用影仓",
+      "type": 3,
+      "api": "csp_YGP",
+      "jar": "./lib/豆瓣主页.png",
+      "playerType": 2,
+      "searchable": 0
+    },
+    {
+      "key": "15",
+      "name": "秒播",
+      "type": 3,
+      "api": "./lib/秒播.py"
+    },
+    {
+      "key": "t4",
+      "name": "热播",
+      "type": 4,
+      "api": "http://8.134.205.252:39466/pz/sx4k.php/api.php/provide/vod/?ac=list"
+    },
+    {
+      "key": "16",
+      "name": "剧集",
+      "type": 3,
+      "api": "./lib/剧集.py"
+    },
+    {
+      "key": "14",
+      "name": "高清",
+      "type": 3,
+      "api": "./lib/高清.py"
+    },
+    {
+      "key": "10",
+      "name": "奈飞",
+      "type": 1,
+      "api": "https://api.wsyzy.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "Netflix电影",
+        "Netflix自制剧"
+      ]
+    },
+    {
+      "key": "9",
+      "name": "动漫",
+      "type": 3,
+      "api": "./lib/动漫.py"
+    },
+    {
+      "key": "2",
+      "name": "聚合",
+      "type": 3,
+      "api": "./lib/聚合.py"
+    },
+    {
+      "key": "23",
+      "name": "听书",
+      "type": 3,
+      "api": "./lib/听书.py"
+    },
+    {
+      "key": "24",
+      "name": "有声",
+      "type": 3,
+      "api": "./lib/有声.py"
+    },
+    {
+      "key": "7",
+      "name": "采集",
+      "type": 3,
+      "api": "./lib/采集.py"
+    },
+    {
+      "key": "11",
+      "name": "网盘",
+      "type": 3,
+      "api": "./lib/网盘.py"
+    },
+    {
+      "key": "12",
+      "name": "磁力",
+      "type": 3,
+      "api": "./lib/磁力.py"
+    },
+    {
+      "key": "测试专用",
+      "name": "贼啦难看",
+      "type": 3,
+      "api": ""
+    }
+  ]
+}
